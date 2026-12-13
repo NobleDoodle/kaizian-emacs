@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Install Emacs with Kaizian theme and font integration
+
+kaizian-pkg-add emacs-pgtk
+kaizian-emacs-setup
+systemctl --user enable --now emacs.service
